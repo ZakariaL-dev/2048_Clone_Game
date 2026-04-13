@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-emerald-100;
+}
+
+.tile {
+  @apply w-full rounded-2xl flex justify-center items-center text-4xl font-medium;
+}
+
+/* matched to site aesthetic: mint and teal palette */
+
+.x2 {
+  background-color: #daffdf; /* Lightest mint */
+  color: #216345;
+}
+
+.x4 {
+  background-color: #cbf1d1; /* Lightest mint */
+  color: #2d6a4f;
+}
+
+.x8 {
+  background-color: #b7e4c7;
+  color: #2d6a4f;
+}
+
+.x16 {
+  background-color: #95d5b2;
+  color: #1b4332;
+}
+
+.x32 {
+  background-color: #74c69d;
+  color: white;
+}
+
+.x64 {
+  background-color: #52b788;
+  color: white;
+}
+
+.x128 {
+  background-color: #40916c;
+  color: white;
+}
+
+.x256 {
+  background-color: #2d6a4f; /* Getting closer to your button color */
+  color: white;
+}
+
+.x512 {
+  background-color: #1b4332;
+  color: white;
+}
+
+.x1024 {
+  background-color: #081c15;
+  color: white;
+}
+
+.x2048 {
+  background-color: #107c70; /* The exact teal from your 'New Game' button */
+  color: white;
+  box-shadow: 0 0 15px rgba(16, 124, 112, 0.5); /* Added a glow for the winning tile */
+}
+
+/* For extreme scores */
+.x4096 {
+  background-color: #00443d;
+  color: #d8f3dc;
+}
